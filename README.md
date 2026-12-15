@@ -3,7 +3,7 @@
   <h1>爱轻取 · AiClipDock</h1>
   <p><strong>把链接里的视频、音频和图片，整理到自己的电脑上。</strong></p>
   <p>macOS · Apple Silicon　 /　 Windows · x64　 /　 1.2.0 内测中</p>
-  <p><a href="#features">主要功能</a>　 ·　 <a href="#preview">更多界面</a>　 ·　 <a href="#status">测试进度</a>　 ·　 <a href="https://github.com/Simon20211205/Aiclipdock/issues">反馈问题</a></p>
+  <p><a href="#features">主要功能</a>　 ·　 <a href="#preview">更多界面</a>　 ·　 <a href="#status">测试进度</a>　 ·　 <a href="https://github.com/Simon20211205/Aiclipdock/issues">反馈问题</a>　 ·　 <a href="https://afdian.com/a/aiclipdock">💜 爱发电支持作者</a></p>
 </div>
 
 ![爱轻取下载工作台，展示链接输入、格式选择、常用平台和任务队列](desk.png)
@@ -37,6 +37,14 @@
 - **已知问题**　平台名称搜索可能不刷新。网站解析受来源、地区和访问权限影响，平台列表仅供参考。
 
 这个仓库用于产品展示和问题反馈，当前未公开发布安装包。请仅保存你有权使用的内容。
+
+## 支持作者
+
+如果爱轻取帮你节省了时间，欢迎在爱发电请我喝杯咖啡。赞助完全自愿，将用于软件维护和功能开发。
+
+[前往爱轻取的爱发电主页](https://afdian.com/a/aiclipdock)，也可以用手机扫描下方二维码。
+
+<a href="https://afdian.com/a/aiclipdock"><img src="afdian.png" width="164" alt="爱轻取爱发电主页二维码"></a>
 
 ## 参与反馈
 
