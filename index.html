@@ -13,10 +13,18 @@ section{border-top:1px solid #dce3ec;padding:54px 0 68px}h2{font-size:30px;lette
 .tip{color:#6741bc;font-weight:600;white-space:nowrap}.support{display:flex;align-items:center;justify-content:space-between;gap:30px;background:#f1efff;padding:36px 42px;border:1px solid #e1dbfb;border-radius:22px;margin-bottom:58px}.support p{max-width:580px;margin:10px 0 18px;color:#4c526b}.support .tip{display:inline-flex;background:#6942c2;color:white;padding:10px 20px;border-radius:12px;font-size:15px}.support .tip:hover{background:#5232a5}.support img{display:block;width:164px;height:164px;border-radius:12px}.support .qr{text-align:center;font-size:13px;color:#614c91}.support .qr img{margin-bottom:6px}
 @media(max-width:860px){.row a.tip:not(.gh){display:inline}.row{gap:12px}.support{padding:24px;flex-direction:column;align-items:flex-start}.support .qr{align-self:center;display:none}.gh{padding:4px 10px}}
 @media(max-width:370px){.row .gh{display:none}}
+
+section[id]{scroll-margin-top:22px}.jump{display:flex;flex-wrap:wrap;gap:9px 20px;margin-top:20px;font-size:14px}.jump a,.author a{color:#2352bb;text-decoration:underline;text-underline-offset:4px}
+.history article{position:relative;padding:0 0 24px 26px;border-left:2px solid #dce6fb}
+.history article:last-child{padding-bottom:0;border-color:transparent}.history article:before{content:"";position:absolute;top:9px;left:-6px;width:10px;height:10px;border-radius:50%;background:#4876db;box-shadow:0 0 0 4px #ebf1ff}
+.history h3,.plan h3{margin:0 0 6px;font-size:18px}.history h3 span{color:#2456c7;margin-right:14px;font-variant-numeric:tabular-nums}
+.history article p,.plan p{margin:0}.plan{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 32px}.plan p{font-size:15px}
+.author aside{background:#eaf1ff;padding:20px 24px;border-radius:14px;margin-top:18px}.author aside p{margin:8px 0 0;color:#354e73}
+@media(max-width:650px){.plan{grid-template-columns:1fr;gap:20px}.history h3 span{font-size:16px}.jump{margin-top:15px}.author aside{padding:18px}}
 </style>
 </head>
 <body>
-<nav><a class="brand" href="./index.html"><img alt="" src="icon.png">爱轻取 <small>AiClipDock</small></a><div class="row"><a href="#features">功能</a><a href="#status">测试进度</a><a class="tip" href="https://afdian.com/a/aiclipdock" target="_blank" rel="noopener noreferrer">♡ 爱发电</a><a class="gh" href="https://github.com/Simon20211205/Aiclipdock">GitHub ↗</a></div></nav>
+<nav><a class="brand" href="./index.html"><img alt="" src="icon.png">爱轻取 <small>AiClipDock</small></a><div class="row"><a href="#features">功能</a><a href="#status">测试进度</a><a href="#history">版本历史</a><a href="#author">关于开发者</a><a class="tip" href="https://afdian.com/a/aiclipdock" target="_blank" rel="noopener noreferrer">♡ 爱发电</a><a class="gh" href="https://github.com/Simon20211205/Aiclipdock">GitHub ↗</a></div></nav>
 <main>
 <div class="hero">
 <div class="intro"><div class="eyebrow">AICLIPDOCK　 /　 1.2.0 内测中</div>
@@ -29,7 +37,10 @@ section{border-top:1px solid #dce3ec;padding:54px 0 68px}h2{font-size:30px;lette
 <div><b>01　/　收集</b><h3>多条链接，一次加入</h3><p>每行粘贴一条链接，按队列依次处理。回到下载记录，搜索标题就能找到之前保存的文件。</p></div>
 <div><b>02　/　挑选</b><h3>只保存需要的部分</h3><p>预览图集，勾选喜欢的图片。下载视频时可以设置画质上限，也可以只提取 MP3 或 M4A。</p></div>
 <div><b>03　/　转换</b><h3>把片段做成动图</h3><p>已有的视频可以转成 MP4 或 GIF，也能截取首帧、导出 WAV 音频。界面支持六种语言。</p></div></div></section>
-<section class="status" id="status"><h2>测试进度</h2><div><p><strong>macOS · Apple Silicon</strong><br>已验证应用启动、公开媒体直链下载和格式转换。</p><p><strong>Windows · x64</strong><br>安装包和共享代码已经过检查，Windows 实机测试尚未完成。</p><p>1.2.0 正在内测，暂未公开安装包。平台搜索有时不会刷新，实际解析取决于来源和访问权限。页面截图使用示例任务。</p></div></section>
+<section class="status" id="status"><div><h2>测试进度</h2><div class="jump"><a href="#history">版本历史</a><a href="#roadmap">开发路线图</a><a href="#author">关于开发者</a></div></div><div><p><strong>macOS · Apple Silicon</strong><br>已验证应用启动、公开媒体直链下载和格式转换。</p><p><strong>Windows · x64</strong><br>安装包和共享代码已经过检查，Windows 实机测试尚未完成。</p><p>1.2.0 正在内测，暂未公开安装包。平台搜索有时不会刷新，实际解析取决于来源和访问权限。页面截图使用示例任务。</p></div></section>
+<section class="status history" id="history"><h2>版本历史</h2><div><article><h3><span>v1.2.0</span>跨平台内测</h3><p>增加 Windows x64 测试包，支持六种界面语言。图集可以先预览，再勾选要保存的图片。</p></article><article><h3><span>v1.1.0</span>下载队列与媒体工具</h3><p>支持批量添加链接、暂停队列和重试任务。加入 M4A、字幕与播放列表选项，可以把已有视频转成 GIF 或提取首帧。</p></article><article><h3><span>v1.0.0</span>Mac 本地预览</h3><p>粘贴单条链接，解析标题，选择原始媒体或 MP3。下载完成后，可以从最近记录在访达中定位文件。</p></article></div></section>
+<section class="status" id="roadmap"><h2>开发路线图</h2><div class="plan"><article><h3>修复平台搜索</h3><p>将已在测试副本验证的修复合入安装包，复测关键词搜索、无匹配结果和清空恢复。</p></article><article><h3>验证 Windows 版</h3><p>在 Windows 电脑上检查安装、首次启动、下载、转换和重启后的设置。</p></article><article><h3>改进链接解析</h3><p>用获准的公开样本检查图集选图、短链接跳转和视频预览失败时的提示。</p></article><article><h3>调整支持方式</h3><p>计划取消每日解析次数限制，在应用内提供自愿赞助入口。现有 1.2.0 测试包仍有额度限制。</p></article></div></section>
+<section class="status author" id="author"><h2>关于开发者</h2><div><p>我是爱轻取的开发者，也是这个项目的维护者。我希望把几个常用操作放在同一个窗口里，比如保存一段视频、从中提取音频，或者挑出图集中想留下的几张照片。</p><p>我会在 <a href="https://github.com/Simon20211205/Aiclipdock">GitHub 项目页</a> 记录进展。欢迎在 <a href="https://afdian.com/a/aiclipdock">爱发电</a> 关注爱轻取。</p><aside><strong>开发手记 · 切换语言后，重启还记得吗？</strong><p>在 1.2.0 的测试中，我发现切换语言后，下拉框已经显示新语言，工作台却还停留在中文。修复后，我逐一切换了六种语言，检查了从下载工作台到偏好设置的六个页面，最后选中法语并重启。再次打开时，界面仍然是法语。</p></aside></div></section>
 <section class="support" id="support"><div><h2>支持作者</h2><p>如果爱轻取帮你节省了时间，欢迎在爱发电请我喝杯咖啡。赞助完全自愿，将用于软件维护和功能开发。</p><a class="tip" href="https://afdian.com/a/aiclipdock" target="_blank" rel="noopener noreferrer">在爱发电支持爱轻取 ↗</a></div><a class="qr" href="https://afdian.com/a/aiclipdock" target="_blank" rel="noopener noreferrer"><img src="afdian.png" alt="爱轻取爱发电主页二维码">扫码前往爱发电</a></section>
 </main><footer><span>爱轻取 · AiClipDock　请仅保存你有权使用的内容。</span><a href="https://github.com/Simon20211205/Aiclipdock/issues">反馈问题 ↗</a></footer>
 <script>
