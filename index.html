@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>爱轻取 AiClipDock · 桌面媒体下载与转换</title>
+<meta name="description" content="爱轻取是为 macOS 和 Windows 设计的媒体工具，可批量管理下载、预览图集、转换视频和提取音频。">
+<link rel="icon" href="icon.png">
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:#142640;background:#f8fafc;font:16px/1.7 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}a{text-decoration:none;color:inherit}a:hover{color:#2759e2}button{cursor:pointer;font:inherit;color:inherit}nav,footer,.row,.brand,.tabs{display:flex;align-items:center}nav,footer{justify-content:space-between}nav,footer,main{width:min(1200px,90%);margin:auto}nav{height:86px}.brand{font-size:21px;font-weight:700;gap:10px}.brand img{width:46px}.brand small{font-size:15px;color:#50627a;letter-spacing:-.3px}.row{gap:30px;font-size:14px}.gh{border:1px solid #ced8e6;padding:6px 16px;border-radius:20px;font-weight:600}.hero{position:relative;isolation:isolate;display:grid;grid-template-columns:38% 59%;align-items:center;gap:3%;padding:74px 0 94px}.hero:before{content:"";position:absolute;inset:0 -4% 0 15%;z-index:-1;background:radial-gradient(ellipse 50% 50% at 54% 50%,#c8d7ff 0,transparent 92%)}.eyebrow{font-size:12px;letter-spacing:2px;color:#3155aa;font-weight:650}.eyebrow:before{content:"";display:inline-block;background:#3e70f9;height:8px;width:8px;border-radius:50%;margin-right:10px}h1,h2,h3,p{margin:0}h1{font-size:clamp(42px,4.45vw,66px);line-height:1.22;letter-spacing:-.045em;margin:21px 0}h1 span{color:#285ce0}p{color:#556983}.intro p{max-width:375px;font-size:17px}.cta{display:inline-flex;background:#255ada;color:white;padding:12px 23px;font-size:15px;font-weight:600;border-radius:12px;gap:32px;margin:28px 0 17px;box-shadow:0 7px 20px #234ab522}.cta:hover{background:#1e48b9;color:white}.os{font-size:13px;color:#63748e}.tabs{justify-content:center;gap:6px;margin-top:20px}.tabs button{border:0;border-radius:30px;padding:7px 16px;background:none;font-size:14px}.tabs button[aria-pressed=true]{background:#183050;color:white}.preview{display:block}.preview img{width:100%;height:auto;display:block;border-radius:14px;box-shadow:0 22px 55px #19336d26,0 0 0 1px #14274a13}
+section{border-top:1px solid #dce3ec;padding:54px 0 68px}h2{font-size:30px;letter-spacing:-1px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:42px;margin-top:28px}.grid b{color:#285ce0;font-size:13px;font-weight:700;letter-spacing:2px}h3{font-size:20px;margin:9px 0}.grid p{font-size:15px}.status{display:grid;grid-template-columns:1fr 2fr;gap:28px}.status p{margin-bottom:14px}.status strong{color:#182f51}footer{border-top:1px solid #dce3ec;padding:26px 0 38px;color:#63748e;font-size:13px}footer a{color:#285ce0}
+@media(max-width:860px){nav{height:70px}.brand small,.row a:not(.gh){display:none}.hero,.grid,.status{grid-template-columns:1fr;gap:32px}.hero{padding:42px 0 50px}.hero:before{inset:28% -4% 0}.intro p{font-size:16px;max-width:490px}h1{font-size:clamp(38px,10vw,54px)}.tabs{gap:0}.tabs button{font-size:13px;padding:6px 11px}section{padding:38px 0}.grid{gap:22px}h2{font-size:25px}footer{align-items:flex-start;flex-direction:column;gap:8px}.preview img{border-radius:9px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav><a class="brand" href="./index.html"><img alt="" src="icon.png">爱轻取 <small>AiClipDock</small></a><div class="row"><a href="#features">功能</a><a href="#status">测试进度</a><a class="gh" href="https://github.com/Simon20211205/Aiclipdock">GitHub ↗</a></div></nav>
+<main>
+<div class="hero">
+<div class="intro"><div class="eyebrow">AICLIPDOCK　 /　 1.2.0 内测中</div>
+<h1>粘贴链接，<br><span>轻取所需。</span></h1>
+<p>批量下载视频、音频和图片。选好格式，保存到你指定的文件夹。</p>
+<a href="#status" class="cta">查看测试进度 <span>↓</span></a>
+<div class="os">macOS · Apple Silicon　 /　 Windows · x64</div></div>
+<div><a class="preview" href="desk.png" title="查看原图"><img width="1180" height="870" src="desk.png" alt="下载工作台示例"></a><div class="tabs" role="group" aria-label="切换界面预览"><button aria-pressed="true" data-img="desk">下载工作台</button><button aria-pressed="false" data-img="tools">媒体工具</button><button aria-pressed="false" data-img="prefs">偏好设置</button></div></div></div>
+<section id="features"><h2>从一条链接，到一组文件</h2><div class="grid">
+<div><b>01　/　收集</b><h3>多条链接，一次加入</h3><p>每行粘贴一条链接，按队列依次处理。回到下载记录，搜索标题就能找到之前保存的文件。</p></div>
+<div><b>02　/　挑选</b><h3>只保存需要的部分</h3><p>预览图集，勾选喜欢的图片。下载视频时可以设置画质上限，也可以只提取 MP3 或 M4A。</p></div>
+<div><b>03　/　转换</b><h3>把片段做成动图</h3><p>已有的视频可以转成 MP4 或 GIF，也能截取首帧、导出 WAV 音频。界面支持六种语言。</p></div></div></section>
+<section class="status" id="status"><h2>测试进度</h2><div><p><strong>macOS · Apple Silicon</strong><br>已验证应用启动、公开媒体直链下载和格式转换。</p><p><strong>Windows · x64</strong><br>安装包和共享代码已经过检查，Windows 实机测试尚未完成。</p><p>1.2.0 正在内测，暂未公开安装包。平台搜索有时不会刷新，实际解析取决于来源和访问权限。页面截图使用示例任务。</p></div></section>
+</main><footer><span>爱轻取 · AiClipDock　请仅保存你有权使用的内容。</span><a href="https://github.com/Simon20211205/Aiclipdock/issues">反馈问题 ↗</a></footer>
+<script>
+const group=document.querySelectorAll('.tabs button'),view=document.querySelector('.preview')
+group.forEach(button=>button.onclick=()=>{
+ group.forEach(b=>b.setAttribute('aria-pressed',String(button===b)))
+ const url=''+button.dataset.img+'.png'
+ view.href=url;view.firstElementChild.src=url;view.firstElementChild.alt=button.textContent+'示例'
+})
+</script></body></html>
